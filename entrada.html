@@ -5,23 +5,77 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title id="titulo-pagina">Cargando... - Blog Matemático</title>
     <style>
-        body {
-            font-family:"Times New Roman", Times, serif;
-            max-width: 700px;
-            margin: 20px auto;
-            padding: 10px;
-            color: #222;
-        }
-        header {
-            border-bottom: 2px solid #46b48c;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-        }
-        .volver {
-            color: #9ab929;
-            text-decoration: none;
-            font-weight: bold;
-        }
+       body {
+    font-family: 'Nunito', Arial, sans-serif;
+    max-width: 780px;
+    margin: 24px auto;
+    padding: 20px;
+    background: linear-gradient(160deg, #eef2f7, #f3eefc);
+    color: #2c3e50;
+    line-height: 1.65;
+    min-height: 100vh;
+}
+
+/* Título principal */
+h1 {
+    color: #28669c;
+    font-size: 30px;
+    margin: 0 0 8px 0;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #8a9a6b;
+}
+
+/* Fecha debajo del título */
+.fecha,
+.publicado,
+[class*="fecha"] {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #178d64;
+    background-color: #ede9fe;
+    border: 1px solid #8a9a6b;
+    border-radius: 6px;
+    padding: 3px 10px;
+    margin-bottom: 18px;
+}
+
+/* Subtítulos de temas (Sistemas de ecuaciones lineales, Matriz expandida, etc.) */
+h2,
+h3,
+.subtitulo {
+    color: #4682B4;
+    background-color: #ede9fe;
+    border: 1px solid #8a9a6b;
+    border-left: 5px solid #28669c;
+    border-radius: 6px;
+    padding: 8px 14px;
+    margin-top: 24px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* Párrafos de contenido, ejemplos, procedimientos y comprobaciones */
+p {
+    background-color: #f8f6ff;
+    border: 1px solid #c5d3ce;
+    border-left: 4px solid #8a9a6b;
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin: 10px 0;
+    font-size: 16px;
+    color: #2c3e50;
+}
+a {
+    color: #9d174d;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #701a75;
+    text-decoration: underline;
+}
     </style>
 </head>
 <body>

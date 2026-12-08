@@ -24,110 +24,164 @@
      90%  { opacity: 1; }
      to   { transform: translateY(-110vh) translateX(20px); opacity: 0; }
     }
-        body {
-            font-family: 'Nunito', Arial, sans-serif;
-         max-width: 700px;
-         margin: 20px auto;
-         padding: 20px;
-         color: #222;
-         background: linear-gradient(160deg, #eef2f7, #f3eefc);
-         min-height: 100vh;
-        }
+      body {
+    font-family: 'Nunito', Arial, sans-serif;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    color: #2c2429;
+    background: linear-gradient(160deg, #fbf4f8, #f3eefc);
+    min-height: 100vh;
+    line-height: 1.6;
+}
 
-        h1 {
-            color: #8FBC8B;
-            cursor: pointer;
-            border-bottom: 2px solid #1a5276;
-            padding-bottom: 5px;
-        }
+h1 {
+    color: #7a2e4d;
+    cursor: pointer;
+    border-bottom: 2px solid #d48ba8;
+    padding-bottom: 6px;
+    margin-top: 0;
+}
 
-        .subtitulo {
-            font-size: 18px;
-            color: #BC8F8F;
-            margin-top: 25px;
-            border-bottom: 1px solid #ccc;
-            padding-bottom: 5px;
-        }
+.subtitulo {
+    font-size: 19px;
+    color: #7a2e4d;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #e2b8c9;
+    padding-bottom: 5px;
+    font-weight: bold;
+}
 
-        p {
-            font-size: 16px;
-            background-color: #f2f2f2;
-            padding: 10px;
-            border-radius: 4px;
-        }
+p {
+    font-size: 16px;
+    background-color: #fff9fc;
+    border: 1px solid #f0dbe6;
+    border-left: 3px solid #c97b9b;
+    padding: 12px 14px;
+    border-radius: 6px;
+    color: #2c2429;
+    margin: 10px 0;
+}
 
-        /* Lista de entradas cargadas dinámicamente */
-        #lista-entradas {
-            list-style-type: none;
-            padding: 0;
-        }
+/* Lista de entradas cargadas dinámicamente */
+#lista-entradas {
+    list-style-type: none;
+    padding: 0;
+}
 
-        #lista-entradas li {
-            background-color: #ede9fe;
-            border: 1px solid #8a9a6b;
-            border-radius: 6px;
-            padding: 15px;
-            margin-bottom: 12px;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
+#lista-entradas li {
+    background-color: #ede9fe;
+    border: 1px solid #8a9a6b;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
 
-        #lista-entradas li:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
+#lista-entradas li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
 
-        #lista-entradas a {
-            color: #4682B4;
-            text-decoration: none;
-            font-size: 18px;
-            font-weight: bold;
-        }
+#lista-entradas a {
+    color: #4682B4;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
 
-        #lista-entradas a:hover {
-            color: #29b92e;
-            text-decoration: underline;
-        }
+#lista-entradas a:hover {
+    color: #7a2e4d;
+    text-decoration: underline;
+}
 
-        .fecha-post {
-            display: inline-block;
-            font-size: 12px;
-            color: #178d64;
-            margin-left: 8px;
-        }
+.fecha-post {
+    display: inline-block;
+    font-size: 12px;
+    color: #178d64;
+    margin-left: 8px;
+}
 
-        .resumen-post {
-            margin: 8px 0 0 0;
-            background-color: transparent;
-            padding: 0;
-            font-size: 14px;
-            color: #621111;
-        }
+.resumen-post {
+    margin: 8px 0 0 0;
+    background-color: transparent;
+    border: none;
+    border-left: none;
+    padding: 0;
+    font-size: 14px;
+    color: #5c2438;
+}
 
-        /* Clases auxiliares para elementos interactivos */
-        ul.interactivo {
-            background-color: #ede9fe;
-            padding: 15px 30px;
-            border: 1px solid #8a9a6b;
-        }
+/* Clases auxiliares para elementos interactivos */
+ul.interactivo {
+    background-color: #ede9fe;
+    padding: 15px 30px;
+    border: 1px solid #8a9a6b;
+    border-radius: 6px;
+}
 
-        ul.interactivo li {
-            margin: 5px 0;
-            cursor: pointer;
-            padding: 4px;
-        }
+ul.interactivo li {
+    margin: 5px 0;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    color: #2c2429;
+}
 
-        .oculto {
-            display: none;
-        }
+ul.interactivo li:hover {
+    background-color: #f8e8f0;
+}
 
-        .resaltado {
-            background-color: #d4efdf;
-            color: #479c6a;
-        }
+.oculto {
+    display: none;
+}
 
-        .cambio-color {
-            color: #F87C63;
-        }
+.resaltado {
+    background-color: #fce4ec;
+    color: #7a2e4d;
+    font-weight: bold;
+}
+
+.cambio-color {
+    color: #9e3b62;
+}
+
+/* Tarjeta para enlaces de herramientas */
+a.herramienta {
+    display: block;
+    background-color: #ede9fe;
+    border: 1px solid #8a9a6b;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 12px;
+    text-decoration: none;
+    color: #5c2438;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+a.herramienta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+a.herramienta strong {
+    display: block;
+    color: #4682B4;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+a.herramienta:hover strong {
+    color: #7a2e4d;
+    text-decoration: underline;
+}
+
+a.herramienta span {
+    font-size: 14px;
+    color: #5c2438;
+}
     </style>
 </head>
 <body>
@@ -144,17 +198,19 @@
     <!-- Aquí JavaScript inyectará las entradas desde posts.js -->
     <ul id="lista-entradas"></ul>
 
+
+    
+        <h2 class="subtitulo">Herramientas</h2>
+        <a class="herramienta" href="graficador.html">
+            <strong>Graficador de Matrices</strong>
+            <span>Convierte una matriz en imagen y aplícale operaciones matriciales.</span>
+        </a>
+
     <h2 class="subtitulo">Recursos y Conceptos Básicos</h2>
 
     <p onclick="alternarLista('conceptos')" style="cursor: pointer;">
         Conceptos Rápidos (Haz clic para mostrar u ocultar)
     </p>
-
-    <h2 class="subtitulo">Herramientas</h2>
-        <a class="herramienta" href="graficador.html">
-            <strong>Graficador de Matrices</strong>
-            <span>Convierte una matriz en imagen y aplícale operaciones matriciales.</span>
-        </a>
 
     <ul id="conceptos" class="interactivo oculto">
         <li onclick="resaltarElemento(this)">Álgebra: Manipulación de símbolos y ecuaciones.</li>
